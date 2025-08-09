@@ -23,7 +23,7 @@ const Navigation = () => {
     { name: "Home", href: "/" },
     { name: "Diagnosis", href: "/diagnosis" },
     { name: "Mental Health", href: "/mental-health" },
-    { name: "Hospitals", href: "/hospitals" },
+    // { name: "Hospitals", href: "/hospitals" },
     { name: "Products", href: "/products" },
     { name: "Articles", href: "/articles" },
     { name: "Med Report", href: "/medical-report" },
